@@ -1,0 +1,77 @@
+body {
+    margin:0;
+    background-color: #1F2937;  
+    font-family: "Orbitron", sans-serif;
+}
+
+.app {
+    width: min(720px, 92vw);
+    position: relative;
+}
+
+.accent {
+    color: #10B981;
+}
+
+.title{
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 50px auto 30px 20px;
+    color: white;
+    letter-spacing: .2px;
+    line-height: 1.1;
+    font-weight: 800;
+  
+}
+
+.subtitle {
+    color: #D5D4D8;
+    margin: 0 0 15px 20px;
+    font-weight: 600;
+    font-size: x-large;
+    
+}
+
+
+#genPassword {
+   border: none;
+  background: #10B981;
+  color: #062412;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .2s ease, background .2s ease;
+  box-shadow: 0 6px 0 rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.12) inset;
+  margin: 30px auto 30px 20px;
+}
+
+.pwd-box{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 39px;  
+  padding: 5px 10px;
+  background: var(--box);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: clamp(14px, 2.2vw, 16px);
+  letter-spacing: .3px;
+  color: #cfe7d8;
+  box-shadow: var(--shadow-soft), inset 0 0 0 1px rgba(255,255,255,.05);
+  cursor: pointer;
+  user-select: all;
+  position: relative;
+  transition: background .2s ease, transform .06s ease;
+  background-color: #273549;
+  border-radius: 3px   ;
+  min-width: 211px;
+  margin: 10px auto 30px 20px;
+}
+
+.divider {
+    display: inline-block;
+    height: 2px;
+    width: 80%;
+    border: none;
+    background-color: #2F3E53;
+    margin: 10px auto 30px 20px;
+}
