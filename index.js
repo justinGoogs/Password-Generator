@@ -12,7 +12,7 @@ function generatePassword(length) {
         const randomIndex = Math.floor(Math.random() * characters.length);
         randomPassword += characters[randomIndex];
     }
-    return randomPassword; // ✅ return the string
+    return randomPassword; // return the string
 }
 
 passwordEl.addEventListener('click', () => {
@@ -24,7 +24,7 @@ passwordEl.addEventListener('click', () => {
         pw2 = generatePassword(15);
     }
 
-    // ✅ assign generated strings to DOM elements
+    // assign generated strings to DOM elements
     passwordOneEl.textContent = pw1;
     passwordTwoEl.textContent = pw2;
 
