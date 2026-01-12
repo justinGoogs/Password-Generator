@@ -16,7 +16,7 @@ body {
 .title{
     font-size: clamp(28px, 4vw, 40px);
     margin: 50px auto 30px 20px;
-    color: white;
+    color: smokewhite;
     letter-spacing: .2px;
     line-height: 1.1;
     font-weight: 800;
